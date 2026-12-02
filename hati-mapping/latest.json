@@ -1,0 +1,13 @@
+{
+ "progetti": [
+  {
+   "key": "14c9cf16639dc9ba",
+   "revision": 1,
+   "file": "progetti/14c9cf16639dc9ba-1.pkg",
+   "sha256": "8a1f5054c4b8c4caa658defbfbd3bc8e358460fd0644688f25953d813582da45",
+   "size": 3274,
+   "min_app": "0.1.8",
+   "at": "2026-12-02T17:41:05.293Z"
+  }
+ ]
+}
