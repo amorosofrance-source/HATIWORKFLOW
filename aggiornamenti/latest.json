@@ -1,8 +1,8 @@
 {
- "version": "0.6.2",
+ "version": "0.6.3",
  "min_shell": "0.6.0",
- "file": "hati-hub-0.6.2.pkg",
- "sha256": "6a63634cae10c9176ded5e9d7362e962a0a207d2b9553e7832be513d58b42500",
- "size": 230789,
- "at": "2026-12-01T18:03:07.150Z"
+ "file": "hati-hub-0.6.3.pkg",
+ "sha256": "f005278f81b6c4d6173a1be7d42d68cfc4d14a620c8dd6c8d6fdbd5b224866d1",
+ "size": 312851,
+ "at": "2026-12-02T03:26:07.580Z"
 }
